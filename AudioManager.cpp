@@ -69,6 +69,7 @@ void AudioManager::playSound(std::string name, float volume)
 
 void AudioManager::update()
 {
+	//Will have to adjust this logic if a pause audio system is implemented
 	while (!sounds.empty() && sounds.front().getStatus() == sf::SoundSource::Status::Stopped)
 	{
 		sounds.pop();

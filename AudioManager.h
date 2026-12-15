@@ -5,6 +5,12 @@
 #include <SFML/Audio.hpp>
 
 
+/*
+TODO:
+-----------------------
+- Lag when playing the first sound effect.
+*/
+
 class AudioManager
 {
 private:

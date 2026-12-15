@@ -67,6 +67,14 @@ private:
 	float cannonFireInterval = 0.05f;
 	bool canCannonFire = true;
 	bool isCannonWatingToFire = false;
+
+	sf::Texture* missileTexture;
+	sf::Vector2f missileSize;
+	float missileAoe;
+	float missileDmg;
+	float missileMaxRange;
+	
+
 	
 	//Debug
 	sf::Font font;

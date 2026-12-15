@@ -29,6 +29,7 @@ void Engine::initTextures()
 	texReg.addTexture("circleIcon", "resource/tex/circleIcon.png");
 	texReg.addTexture("squareIcon", "resource/tex/squareIcon.png");
 	texReg.addTexture("explosion_0", "resource/tex/explosion_0.png");
+	texReg.addTexture("bg_sky_0", "resource/tex/skyBG.png");
 }
 
 void Engine::initAudio()
@@ -41,7 +42,8 @@ void Engine::initState()
 	//currState = new State_Game(texReg, win);
 	//currState = new State_Heli(&texReg,&audioManager, this->win);
 	//currState = new State_Menu(textureHandler, this->win);
-	currState = new EditorState(&texReg, &audioManager ,this->win);
+	//currState = new EditorState(&texReg, &audioManager ,this->win);
+	currState = new MenuState(&texReg, &audioManager, this->win);
 }
 
 Engine::Engine()
